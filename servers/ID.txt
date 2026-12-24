@@ -1,0 +1,2 @@
+# signed 1 servers/ID.txt 2026-12-24T19:54:51Z 50 44dd2180d0f20f4125565ae3f6e9fd3b qaLjYDfwgg1oM76iNtJMxdL0+J4rt/SXlN3ft58py5R2nc7mP1tj/rFjNr6OABqUVsaVTZ+X/HBgZXAbfRAHAw==
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.145.43:443?encryption=none&type=ws&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&fp=chrome#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%201153%20ms%20%C2%B7%207.9%20Mbps
